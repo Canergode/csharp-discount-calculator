@@ -1,0 +1,28 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace DiscountCalculator 
+{
+
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            // Get shopping amount from user 
+            Console.WriteLine("How much did you spend?");
+            var input = Console.ReadLine();
+            int amount = Convert.ToInt32(input);
+
+            // Calculate 10% discount
+            int discount = amount / 10;
+
+            Console.WriteLine(discount + " TL discount earned!");
+            Console.ReadLine();
+        }
+
+    }
+
+}
